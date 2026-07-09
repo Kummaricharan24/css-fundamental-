@@ -1,0 +1,38 @@
+div{
+    width: 100px;
+    height: 100px;
+    
+    border: 2px solid black;
+    margin-bottom:20px;
+    display:inline-block;
+}
+#box1{
+    position: absolute;
+    top: 140px;
+    left: 30px;
+    background-image: url('img_photo.avif');
+    background-size: cover;
+    
+}
+#box2{
+    position: absolute;
+    top: 140px;
+    left: 200px;
+    background-image: url('img2_photo.avif');
+    background-size: cover;      /* fixed */
+    background-repeat: no-repeat;
+    background-position: center;
+}
+  
+
+#box3{
+    position: absolute;
+    top: 140px;
+   left: 450px;
+}
+#box4{
+    position: absolute;
+    top: 140px;
+    left: 600px;
+}
+
