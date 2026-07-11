@@ -1,0 +1,319 @@
+* {
+    margin: 0;
+    font-family: arial;
+    box-sizing: border-box;
+}
+
+.navbar {
+    height: 60px;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    background-color: #0f1111;
+    color: white;
+
+    /* Fixed navbar */
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+}
+
+.nav-logo {
+    height: 50px;
+    width: 100px;
+}
+
+.logo {
+    background-image: url(img7.png);
+    height: 50px;
+    width: 100px;
+    background-size: cover;
+}
+
+.border {
+    border: 2px solid transparent;
+}
+
+.border:hover {
+    border: 2px solid white;
+}
+
+.add {
+    margin-left: 15px;
+}
+
+.add3 {
+    display: flex;
+}
+
+.add2 {
+    font-size: 20px;
+}
+
+.add:hover {
+    border: 1.5px solid white;
+}
+
+.sel {
+    display: flex;
+    justify-content: space-evenly;
+    height: 40px;
+    width: 450px;
+    border-radius: 5px;
+}
+
+.sel2 {
+    background-color: #f3f3f3;
+    width: 50px;
+    text-align: center;
+    border-top-left-radius: 5px;
+    border-bottom-left-radius: 5px;
+    border: none;
+}
+
+.icon {
+    width: 45px;
+    display: flex;
+    color: #0f1111;
+    background-color: rgb(255, 174, 0);
+    justify-content: center;
+    align-items: center;
+    border: none;
+    border-top-right-radius: 5px;
+    border-bottom-right-radius: 5px;
+    font-size: 1.2rem;
+}
+
+.input {
+    width: 100%;
+    border: none;
+    font-size: 20px;
+}
+
+.sel3 {
+    display: flex;
+    width: 42px;
+    height: 42px;
+    font-size: 20px;
+    border-radius: 4px;
+    font-weight: bold;
+    color: white;
+    background-color: #0f1111;
+    border-color: #0f1111;
+}
+
+.name {
+    font-size: smaller;
+}
+
+.acc {
+    font-weight: 700;
+}
+
+.ret {
+    font-size: 12px;
+}
+
+.cart {
+    display: flex;
+    margin-right: 10px;
+}
+
+.solid {
+    font-size: 25px;
+}
+
+.cart1 {
+    font-size: 20px;
+}
+
+.nev-bar2 {
+    height: 25px;
+    display: flex;
+    justify-content: space-between;
+    background-color: #171310c2;
+    color: white;
+    align-items: center;
+
+    /* Fixed second bar, sits right below navbar */
+    position: fixed;
+    top: 60px; /* height of .navbar */
+    left: 0;
+    width: 100%;
+    z-index: 999;
+}
+
+.a {
+    display: flex;
+}
+
+.b {
+    margin-left: 50px;
+}
+
+.c {
+    margin-right: 50px;
+}
+
+.z {
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.h {
+    background-image: url(img8.jpg);
+    height: 300px;
+    width: 100%;
+    background-size: cover;
+}
+
+/* Push page content down so it doesn't hide under the fixed bars */
+body {
+    padding-top: 85px; /* 60px navbar + 25px nev-bar2 */
+}
+
+/* Product row: cards sit side-by-side */
+.shoping {
+    display: flex;
+    flex-wrap: wrap;
+    margin-top: 45px;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+.sare1,
+.sare2,
+.sare3,
+.sare4,
+.sare5,
+.sare6,
+.sare7,
+.sare8 {
+    display: flex;
+    flex-direction: column;
+    width: 300px;
+    height: 500px;
+}
+
+.l {
+    height: auto;
+    width: 250px;
+}
+
+.f {
+    display: flex;
+}
+
+.charan1 {
+    background-image: url(img9.jpg);
+    height: 250px;
+    width: 250px;
+    background-size: cover;
+}
+
+.charan2 {
+    background-image: url(img10.jpg);
+    background-size: cover;
+    height: 250px;
+    width: 200px;
+}
+
+.charan3 {
+    background-image: url(img11.jpg);
+    background-size: cover;
+    height: 250px;
+    width: 200px;
+}
+
+.charan4 {
+    background-image: url(img12.jpg);
+    background-size: cover;
+    height: 250px;
+    width: 200px;
+}
+
+.charan5 {
+    background-image: url(img13.jpg);
+    background-size: cover;
+    height: 250px;
+    width: 200px;
+}
+
+.charan6 {
+    background-image: url(img14.webp);
+    background-size: cover;
+    height: 250px;
+    width: 200px;
+}
+
+.charan7 {
+    background-image: url(img16.webp);
+    background-size: cover;
+    height: 250px;
+    width: 200px;
+}
+
+.charan8 {
+    background-image: url(img17.webp);
+    background-size: cover;
+    height: 250px;
+    width: 200px;
+}
+
+/* Price details for product cards */
+.price-box {
+    display: flex;
+    flex-direction: column;
+    padding: 8px 5px;
+}
+
+.price-title {
+    font-size: 16px;
+    color: #0f1111;
+    margin-bottom: 4px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.price-row {
+    display: flex;
+    align-items: baseline;
+    gap: 6px;
+}
+
+.price-current {
+    font-size: 22px;
+    font-weight: 700;
+    color: #0f1111;
+}
+
+.price-symbol {
+    font-size: 13px;
+    font-weight: 700;
+    position: relative;
+    top: -8px;
+}
+
+.price-mrp {
+    font-size: 14px;
+    color: #565959;
+    text-decoration: line-through;
+}
+
+.price-discount {
+    font-size: 14px;
+    color: #cc0c39;
+    font-weight: 600;
+}
+
+.price-rating {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    font-size: 13px;
+    color: #007185;
+    margin-bottom: 4px;
+}
